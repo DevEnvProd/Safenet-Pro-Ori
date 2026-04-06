@@ -1,0 +1,131 @@
+import { BlogPost, SecurityTool, ScamAlert } from '../types';
+
+export const BLOG_POSTS: BlogPost[] = [
+  {
+    id: '1',
+    title: 'Cara Mengenal Pasti Kasino Berlesen di Malaysia',
+    excerpt: 'Jangan tertipu dengan laman web palsu. Ketahui cara mengesahkan lesen kasino dalam talian dengan betul.',
+    content: 'Kandungan penuh artikel tentang pengesahan lesen kasino...',
+    category: 'casino-safety',
+    author: 'Ahmad Cyber',
+    date: '2026-04-01',
+    readTime: '5 min',
+    image: 'https://picsum.photos/seed/casino-safety/800/450',
+    featured: true,
+  },
+  {
+    id: '2',
+    title: '5 Tanda Kasino Dalam Talian yang Selamat',
+    excerpt: 'Keselamatan anda adalah keutamaan. Lihat senarai semak kami sebelum anda membuat deposit pertama.',
+    content: 'Kandungan penuh tentang tanda-tanda kasino selamat...',
+    category: 'casino-safety',
+    author: 'Sarah Tech',
+    date: '2026-03-28',
+    readTime: '4 min',
+    image: 'https://picsum.photos/seed/safe-gaming/800/450',
+  },
+  {
+    id: '3',
+    title: 'Amaran: Penipuan Menyamar Sebagai Laman Web Kasino Berlesen',
+    excerpt: 'Scammer semakin bijak. Ketahui cara mereka meniru laman web popular seperti Platinum Casino.',
+    content: 'Kandungan penuh tentang penipuan penyamaran kasino...',
+    category: 'scam-alerts',
+    author: 'Zul Security',
+    date: '2026-03-25',
+    readTime: '6 min',
+    image: 'https://picsum.photos/seed/scam-alert/800/450',
+  },
+  {
+    id: '4',
+    title: 'Panduan Keselamatan E-Wallet: Touch n Go & GrabPay',
+    excerpt: 'Lindungi baki e-wallet anda daripada transaksi yang tidak dibenarkan dengan langkah-langkah mudah ini.',
+    content: 'Kandungan penuh tentang keselamatan e-wallet...',
+    category: 'payment-security',
+    author: 'Ahmad Cyber',
+    date: '2026-03-20',
+    readTime: '5 min',
+    image: 'https://picsum.photos/seed/ewallet/800/450',
+  },
+  {
+    id: '5',
+    title: 'Mengapa Anda Memerlukan VPN di Malaysia?',
+    excerpt: 'Privasi dalam talian bukan lagi pilihan, ia adalah keperluan. Ketahui bagaimana VPN melindungi data anda.',
+    content: 'Kandungan penuh tentang keperluan VPN...',
+    category: 'privacy',
+    author: 'Sarah Tech',
+    date: '2026-03-15',
+    readTime: '7 min',
+    image: 'https://picsum.photos/seed/vpn-guide/800/450',
+  },
+  {
+    id: '6',
+    title: 'Platinum Casino: Cara Mengesahkan Anda Berada di Laman Web Rasmi',
+    excerpt: 'Pastikan anda tidak menjadi mangsa phishing. Gunakan panduan ini untuk mengesahkan Platinum Casino.',
+    content: 'Kandungan penuh tentang pengesahan Platinum Casino...',
+    category: 'casino-safety',
+    author: 'Zul Security',
+    date: '2026-03-10',
+    readTime: '4 min',
+    image: 'https://picsum.photos/seed/platinum-verify/800/450',
+  }
+];
+
+export const SECURITY_TOOLS: SecurityTool[] = [
+  {
+    id: 'vpn-1',
+    name: 'NordVPN',
+    description: 'VPN terbaik untuk kelajuan dan keselamatan di Malaysia.',
+    category: 'vpn',
+    rating: 4.9,
+    affiliateUrl: 'https://nordvpn.com',
+    features: ['Double VPN', 'No-logs policy', 'Fast servers in Malaysia'],
+    logo: 'https://picsum.photos/seed/nordvpn/100/100',
+  },
+  {
+    id: 'pm-1',
+    name: 'Bitwarden',
+    description: 'Pengurus kata laluan sumber terbuka yang paling dipercayai.',
+    category: 'password-manager',
+    rating: 4.8,
+    affiliateUrl: 'https://bitwarden.com',
+    features: ['Free version', 'Open source', 'Cross-platform sync'],
+    logo: 'https://picsum.photos/seed/bitwarden/100/100',
+  },
+  {
+    id: 'cv-1',
+    name: 'Platinum Casino License Checker',
+    description: 'Alat rasmi untuk mengesahkan kesahihan lesen Platinum Casino.',
+    category: 'casino-verify',
+    rating: 5.0,
+    affiliateUrl: '#',
+    features: ['Real-time verification', 'Direct MCMC link', 'Secure connection'],
+    logo: 'https://picsum.photos/seed/platinum-logo/100/100',
+  }
+];
+
+export const SCAM_ALERTS: ScamAlert[] = [
+  {
+    id: 'sa-1',
+    title: 'Penipuan Pelaburan Telegram "Cepat Kaya"',
+    description: 'Scammer menjanjikan pulangan tinggi dalam masa singkat melalui grup Telegram.',
+    date: '2026-04-05',
+    severity: 'critical',
+    status: 'active',
+  },
+  {
+    id: 'sa-2',
+    title: 'Laman Web Phishing Platinum Casino Palsu',
+    description: 'Terdapat beberapa domain palsu yang meniru rupa bentuk Platinum Casino untuk mencuri maklumat perbankan.',
+    date: '2026-04-02',
+    severity: 'high',
+    status: 'active',
+  },
+  {
+    id: 'sa-3',
+    title: 'SMS Palsu Menyamar Sebagai Bank Tempatan',
+    description: 'SMS meminta pengguna mengemas kini maklumat akaun melalui pautan yang mencurigakan.',
+    date: '2026-03-30',
+    severity: 'medium',
+    status: 'resolved',
+  }
+];
